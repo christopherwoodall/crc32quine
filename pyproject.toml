@@ -1,0 +1,14 @@
+[project]
+name = "crc32quine"
+version = "0.1.0"
+description = "GPU Visual Quine Search"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "cupy-cuda13x>=14.1.1",
+    "torch>=2.13.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
